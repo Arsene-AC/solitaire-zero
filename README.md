@@ -1,41 +1,41 @@
-# Solitaire App (solitaire)
+# Solitaire Zero
 
-A Solitaire win project
+Solitaire Zero is a custom implementation of the classic Solitaire card game built with **Vue.js** and **Quasar CLI**.
 
-## Install the dependencies
-```bash
-yarn
-# or
-npm install
-```
+The project was developed as a learning and experimentation platform for frontend development, game logic implementation, and data management using a lightweight backend.
 
-### Start the app in development mode (hot-code reloading, error reporting, etc.)
-```bash
-quasar dev
-```
+## Features
 
+- Classic Solitaire gameplay
+- Interactive card movements
+- Game state management
+- Card correction and debugging tools
+- Modern UI built with Quasar Framework
 
-### Lint the files
-```bash
-yarn lint
-# or
-npm run lint
-```
+## Tech Stack
 
+- Vue.js
+- Quasar CLI
+- Node.js
+- SQLite / MySQL (depending on configuration)
+- Axios
 
-### Format the files
-```bash
-yarn format
-# or
-npm run format
-```
+## Project Structure
 
+Frontend:
 
+- Vue.js + Quasar components
+- Game logic and UI rendering
 
-### Build the app for production
-```bash
-quasar build
-```
+Backend:
 
-### Customize the configuration
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).
+- Node.js API
+- Database for storing card states
+
+## Purpose
+
+The goal of this project is to explore how a traditional card game can be implemented using modern web technologies while maintaining a clear separation between game logic, UI, and data storage.
+
+## Author
+
+Arsène Cikuru
